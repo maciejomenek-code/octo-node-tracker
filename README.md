@@ -66,3 +66,17 @@ Do not hard-code assumed orange/yellow/green/grey thresholds until verified. The
 See [ROADMAP.md](ROADMAP.md) for phases and [TODO.md](TODO.md) for actionable work.
 
 The first milestone is a proof of concept that can reliably identify and suppress one known native gathering marker while leaving every unrelated minimap marker unchanged.
+
+
+### Phase 0 environment inventory
+
+On the Linux machine that runs OctoWoW, run the read-only diagnostic:
+
+```bash
+curl -fsSLo /tmp/octo-node-tracker-diagnose.sh https://raw.githubusercontent.com/maciejomenek-code/octo-node-tracker/main/tools/diagnose_environment.sh
+bash /tmp/octo-node-tracker-diagnose.sh
+```
+
+The script checks likely client executables, extension module filenames, addon directories, and Wine/Lutris availability. It reports file metadata and SHA-256 hashes; it does not modify the game installation or print Lutris configuration contents. If OctoWoW is installed elsewhere, set `OCTOWOW_DIR` and/or `WINEPREFIX` before running it.
+
+Paste the output into the project discussion so the compatibility audit can use the exact installed build.

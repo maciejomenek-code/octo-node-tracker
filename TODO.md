@@ -4,6 +4,8 @@ Actionable task list. Keep this file synchronized with [ROADMAP.md](ROADMAP.md);
 
 ## P0 — Blocking research
 
+- [x] Review public SuperWoW/Nampower documentation and a native minimap-hook precedent; record findings in `docs/PHASE_0_RESEARCH.md`.
+
 - [x] Add a read-only environment inventory script (`tools/diagnose_environment.sh`).
 - [ ] Run the inventory on the target machine and capture OctoWoW client executable version, SHA-256, architecture, and file metadata.
 - [ ] Record SuperWoW and Nampower versions and how each is loaded.

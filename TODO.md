@@ -4,7 +4,8 @@ Actionable task list. Keep this file synchronized with [ROADMAP.md](ROADMAP.md);
 
 ## P0 — Blocking research
 
-- [ ] Capture OctoWoW client executable version, SHA-256, architecture, and file metadata.
+- [x] Add a read-only environment inventory script (`tools/diagnose_environment.sh`).
+- [ ] Run the inventory on the target machine and capture OctoWoW client executable version, SHA-256, architecture, and file metadata.
 - [ ] Record SuperWoW and Nampower versions and how each is loaded.
 - [ ] Audit the Lua API and extension hooks for selective native minimap-marker suppression.
 - [ ] Inspect the exact native Find Herbs / Find Minerals marker path in the target client.

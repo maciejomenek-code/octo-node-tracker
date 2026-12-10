@@ -98,3 +98,8 @@ A release must not:
 - depend on unverified offsets;
 - claim skill-up accuracy without OctoWoW-specific validation;
 - require packet manipulation or automated gameplay.
+
+
+## Phase 0 research record
+
+Preliminary public-source findings are tracked in [docs/PHASE_0_RESEARCH.md](docs/PHASE_0_RESEARCH.md). They establish a native minimap-hook precedent, but do not yet identify a safe gathering-marker suppression point in the OctoWoW executable. Target-machine inventory remains a blocking dependency.

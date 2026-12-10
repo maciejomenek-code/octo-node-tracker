@@ -12,7 +12,7 @@ have() { command -v "$1" >/dev/null 2>&1; }
 section "Host"
 printf 'Date: '; date -Is 2>/dev/null || date
 printf 'Kernel: '; uname -srmo 2>/dev/null || uname -a
-for cmd in wine wine64 lutris file sha256sum objdump; do
+for cmd in wine wine64 lutris file sha256sum objdump exiftool; do
   if have "$cmd"; then printf '%s: %s\n' "$cmd" "$(command -v "$cmd")"; fi
 done
 if have wine; then wine --version 2>&1 | head -n 1; fi
@@ -30,6 +30,7 @@ describe_file() {
   printf '\n-- %s --\n' "$f"
   if have file; then file "$f"; fi
   if have sha256sum; then sha256sum "$f"; fi
+  if have exiftool; then exiftool -s -FileVersion -ProductVersion -ProductName "$f" 2>/dev/null; fi
   if have objdump; then
     objdump -f "$f" 2>/dev/null | sed -n '1,5p'
     objdump -p "$f" 2>/dev/null | grep -E '^(MajorImageVersion|MinorImageVersion|MajorOperatingSystemVersion|MinorOperatingSystemVersion|Time/Date stamp|Subsystem|DLL Name)' | head -n 20 || true

@@ -63,7 +63,7 @@ Do not hard-code assumed orange/yellow/green/grey thresholds until verified. The
 
 ## Development
 
-See [ROADMAP.md](ROADMAP.md) for phases and [TODO.md](TODO.md) for actionable work.
+See [ROADMAP.md](ROADMAP.md) for phases, [TODO.md](TODO.md) for actionable work, and [docs/PHASE_0_RESEARCH.md](docs/PHASE_0_RESEARCH.md) for the preliminary client-extension and native-hook review.
 
 The first milestone is a proof of concept that can reliably identify and suppress one known native gathering marker while leaving every unrelated minimap marker unchanged.
 
